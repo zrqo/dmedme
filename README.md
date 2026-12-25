@@ -1,6 +1,6 @@
 # dmedme
 
-Portable C99 tools to compute theoretical **DME-DME crosscut coverage** across a geographic region and visualize dead zones in **Google Earth** or **QGIS**.
+Portable C99 tools to compute theoretical **DME-DME crosscut coverage** across a geographic region and visualise dead zones in **Google Earth** or **QGIS**.
 
 Built with zero external library dependencies beyond Charles Karney's two-file C geodesic library (`geodesic.c` / `geodesic.h`), using POSIX threads for fast multi-core evaluation across FreeBSD, macOS (Apple Silicon & Intel), and Linux (x86_64 & ARM64).
 
@@ -8,7 +8,7 @@ Built with zero external library dependencies beyond Charles Karney's two-file C
 
 Following the UNIX pipeline philosophy, the suite consists of three small programs:
 
-1. **`navaids2dme`** — Parses OurAirports `navaids.csv`, extracts DME-capable navaids, resolves collocated DME coordinates/elevations, and emits a normalized TSV table.
+1. **`navaids2dme`** — Parses OurAirports `navaids.csv`, extracts DME-capable navaids, resolves collocated DME coordinates/elevations, and emits a normalised TSV table.
 2. **`dme_grid`** — Evaluates WGS84 line-of-sight visibility and best inter-station crossing angles across a lat/lon grid, outputting an ESRI ASCII Grid (`.asc`).
 3. **`asc2kml`** — Renders an `.asc` grid into an RGBA PNG and KML `<GroundOverlay>` (`.kml` + `.png`, easily zipped into `.kmz`).
 
