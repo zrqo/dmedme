@@ -15,18 +15,16 @@ Following the UNIX pipeline philosophy, the suite consists of three small progra
 ## Prerequisites
 
 - A C99 compiler (`clang` or `gcc`) and `make` (works with BSD `make` and GNU `make`).
-- **Karney's C geodesic library** (`geodesic.c` and `geodesic.h` from [`geographiclib/geographiclib-c`](https://github.com/geographiclib/geographiclib-c), MIT License), placed in `vendor/`.
-- **OurAirports `navaids.csv`** (public domain), placed in `data/navaids.csv`.
+- OurAirports `navaids.csv` (Public Domain), placed in `data/navaids.csv` (see `data/README.md`).
+
+*(Karney's `geodesic.c` and `geodesic.h` are already bundled in `vendor/`.)*
 
 ## Build
 
 ```sh
-git clone <your-repo-url> dmedme
+git clone https://github.com/zrqo/dmedme.git
 cd dmedme
-
-# Place vendor/geodesic.c and vendor/geodesic.h in vendor/
 make
-```
 
 Tested on FreeBSD (`clang` / BSD `make`), and portable to macOS (ARM64/x86_64) and Linux (`gcc`/`clang`).
 
