@@ -1,3 +1,8 @@
+/*
+ * Copyright (c) 2026, Barry Martin
+ * SPDX-License-Identifier: BSD-2-Clause
+ */
+
 #ifdef __linux__
 #  ifndef _DEFAULT_SOURCE
 #    define _DEFAULT_SOURCE
